@@ -1,20 +1,20 @@
 {
-  "generated": "2026-09-01T07:06:46.661652Z",
-  "database_version": "2026/09",
-  "database_updated": "2026-09-01T07:06:18.091299Z",
+  "generated": "2026-10-01T08:10:04.555331Z",
+  "database_version": "2026/10",
+  "database_updated": "2026-10-01T08:09:40.415434Z",
   "basic": {
-    "total_families": 2424,
-    "total_variants": 3885,
+    "total_families": 2432,
+    "total_variants": 3898,
     "avg_variants_per_family": 1.6,
     "categories": {
-      "sans-serif": 2150,
+      "sans-serif": 2158,
       "serif": 129,
       "monospace": 67,
       "handwriting": 50,
       "display": 28
     },
     "weights": {
-      "400": 2633,
+      "400": 2646,
       "700": 522,
       "300": 223,
       "500": 125,
@@ -24,31 +24,36 @@
       "900": 67
     },
     "styles": {
-      "normal": 3161,
-      "italic": 721,
+      "normal": 3169,
+      "italic": 726,
       "oblique": 3
     }
   },
   "file_sizes": {
     "overall": {
-      "total_files": 2698,
-      "total_size_mb": 1790.81,
-      "avg_size_kb": 679.68,
-      "median_size_kb": 154.79,
+      "total_files": 2707,
+      "total_size_mb": 1802.13,
+      "avg_size_kb": 681.71,
+      "median_size_kb": 155.09,
       "min_size_kb": 14.45,
       "max_size_kb": 57346.46,
-      "std_dev_kb": 2576.93
+      "std_dev_kb": 2578.35
     },
     "by_category": {
       "sans-serif": {
-        "count": 2381,
-        "avg_size_kb": 661.97,
-        "total_size_mb": 1539.21
+        "count": 2391,
+        "avg_size_kb": 665.82,
+        "total_size_mb": 1554.66
       },
       "serif": {
-        "count": 160,
-        "avg_size_kb": 1152.09,
-        "total_size_mb": 180.01
+        "count": 159,
+        "avg_size_kb": 1132.76,
+        "total_size_mb": 175.89
+      },
+      "handwriting": {
+        "count": 50,
+        "avg_size_kb": 372.32,
+        "total_size_mb": 18.18
       },
       "monospace": {
         "count": 79,
@@ -59,17 +64,16 @@
         "count": 28,
         "avg_size_kb": 237.86,
         "total_size_mb": 6.5
-      },
-      "handwriting": {
-        "count": 50,
-        "avg_size_kb": 372.32,
-        "total_size_mb": 18.18
       }
     },
     "by_weight": {
       "400": {
-        "count": 1766,
-        "avg_size_kb": 732.78
+        "count": 1771,
+        "avg_size_kb": 734.05
+      },
+      "700": {
+        "count": 101,
+        "avg_size_kb": 379.86
       },
       "300": {
         "count": 85,
@@ -79,64 +83,60 @@
         "count": 27,
         "avg_size_kb": 515.48
       },
-      "600": {
-        "count": 22,
-        "avg_size_kb": 321.25
-      },
-      "700": {
-        "count": 101,
-        "avg_size_kb": 379.86
-      },
-      "100": {
-        "count": 37,
-        "avg_size_kb": 637.53
-      },
       "200": {
         "count": 43,
         "avg_size_kb": 329.83
       },
+      "600": {
+        "count": 22,
+        "avg_size_kb": 321.25
+      },
       "900": {
         "count": 18,
         "avg_size_kb": 697.13
+      },
+      "100": {
+        "count": 37,
+        "avg_size_kb": 637.53
       }
     }
   },
   "previews": {
-    "families_with_previews": 2352,
-    "total_compressed_size": 8328248,
-    "avg_preview_size": 3541.0,
-    "median_preview_size": 2140.0,
+    "families_with_previews": 2361,
+    "total_compressed_size": 8345600,
+    "avg_preview_size": 3535.0,
+    "median_preview_size": 2140,
     "min_preview_size": 208,
     "max_preview_size": 119520,
-    "total_preview_size_mb": 7.94
+    "total_preview_size_mb": 7.96
   },
   "licenses": {
     "distribution": {
-      "OFL": 2368,
+      "OFL": 2372,
       "LICENSE": 42,
+      "Open Source": 7,
       "Apache": 6,
-      "LICENCE": 5,
-      "Open Source": 3
+      "LICENCE": 5
     },
     "by_category": {
       "sans-serif": {
-        "OFL": 2094,
+        "OFL": 2098,
         "LICENSE": 42,
+        "Open Source": 7,
         "Apache": 6,
-        "LICENCE": 5,
-        "Open Source": 3
+        "LICENCE": 5
       },
       "serif": {
         "OFL": 129
+      },
+      "handwriting": {
+        "OFL": 50
       },
       "monospace": {
         "OFL": 67
       },
       "display": {
         "OFL": 28
-      },
-      "handwriting": {
-        "OFL": 50
       }
     }
   },
@@ -147,7 +147,23 @@
         "variants": 18
       },
       {
+        "family": "Taviraj",
+        "variants": 18
+      },
+      {
+        "family": "Fira Sans",
+        "variants": 18
+      },
+      {
         "family": "Barlow",
+        "variants": 18
+      },
+      {
+        "family": "Prompt",
+        "variants": 18
+      },
+      {
+        "family": "Lato",
         "variants": 18
       },
       {
@@ -159,23 +175,7 @@
         "variants": 18
       },
       {
-        "family": "Prompt",
-        "variants": 18
-      },
-      {
-        "family": "Taviraj",
-        "variants": 18
-      },
-      {
-        "family": "Lato",
-        "variants": 18
-      },
-      {
         "family": "Barlow Semi Condensed",
-        "variants": 18
-      },
-      {
-        "family": "Fira Sans",
         "variants": 18
       },
       {
@@ -195,6 +195,10 @@
         "variants": 16
       },
       {
+        "family": "Alegreya Sans SC",
+        "variants": 14
+      },
+      {
         "family": "Rounded Mplus 1c",
         "variants": 14
       },
@@ -203,15 +207,11 @@
         "variants": 14
       },
       {
-        "family": "Alegreya Sans SC",
-        "variants": 14
-      },
-      {
-        "family": "Chakra Petch",
+        "family": "KoHo",
         "variants": 12
       },
       {
-        "family": "Fahkwang",
+        "family": "Chakra Petch",
         "variants": 12
       },
       {
@@ -229,11 +229,27 @@
         "weights": 8
       },
       {
-        "family": "Encode Sans Semi Condensed",
+        "family": "Saira Condensed",
         "weights": 8
       },
       {
-        "family": "Saira Condensed",
+        "family": "Taviraj",
+        "weights": 8
+      },
+      {
+        "family": "Saira SemiCondensed",
+        "weights": 8
+      },
+      {
+        "family": "Encode Sans Semi Expanded",
+        "weights": 8
+      },
+      {
+        "family": "Encode Sans Expanded",
+        "weights": 8
+      },
+      {
+        "family": "Fira Sans",
         "weights": 8
       },
       {
@@ -241,11 +257,15 @@
         "weights": 8
       },
       {
+        "family": "Prompt",
+        "weights": 8
+      },
+      {
         "family": "Encode Sans Condensed",
         "weights": 8
       },
       {
-        "family": "Saira SemiCondensed",
+        "family": "Lato",
         "weights": 8
       },
       {
@@ -257,40 +277,20 @@
         "weights": 8
       },
       {
-        "family": "Prompt",
-        "weights": 8
-      },
-      {
-        "family": "Saira ExtraCondensed",
-        "weights": 8
-      },
-      {
-        "family": "Encode Sans Semi Expanded",
-        "weights": 8
-      },
-      {
-        "family": "Taviraj",
-        "weights": 8
-      },
-      {
-        "family": "Lato",
-        "weights": 8
-      },
-      {
         "family": "Barlow Semi Condensed",
         "weights": 8
       },
       {
-        "family": "Encode Sans Expanded",
+        "family": "Montserrat Alternates",
         "weights": 8
       }
     ],
-    "single_variant_families": 1748,
-    "multi_variant_families": 676
+    "single_variant_families": 1751,
+    "multi_variant_families": 681
   },
   "quality": {
     "completeness": {
-      "preview_coverage": 97.0,
+      "preview_coverage": 97.1,
       "license_coverage": 100.0,
       "size_data_coverage": 100.0
     },
@@ -305,28 +305,28 @@
       "weights_covered": 8,
       "most_common_category": [
         "sans-serif",
-        2150
+        2158
       ],
       "most_common_weight": [
         400,
-        2633
+        2646
       ]
     }
   },
   "database": {
-    "original_database_size_kb": 9218.45,
+    "original_database_size_kb": 9238.87,
     "optimized_files": {
-      "font-database-optimized.json": 9218.45,
-      "font-database.json.gz": 6265.12
+      "font-database-optimized.json": 9238.87,
+      "font-database.json.gz": 6279.76
     },
     "index_files": {
-      "font-families-index.json": 40.9,
-      "font-categories-index.json": 40.96,
-      "font-popular-index.json": 3.82
+      "font-families-index.json": 41.01,
+      "font-categories-index.json": 41.07,
+      "font-popular-index.json": 3.81
     },
-    "database_version": "2026/09",
-    "last_updated": "2026-09-01T07:06:18.091299Z",
+    "database_version": "2026/10",
+    "last_updated": "2026-10-01T08:09:40.415434Z",
     "optimization_applied": true,
-    "total_distribution_size_kb": 24787.71
+    "total_distribution_size_kb": 24843.39
   }
 }
