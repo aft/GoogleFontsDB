@@ -1,0 +1,17 @@
+{
+  "archived_date": "2026-11-01T08:34:31.029252Z",
+  "archive_path": "archives/2026/11",
+  "archived_files": [
+    "font-database.json",
+    "font-database-optimized.json",
+    "font-database.json.gz",
+    "font-families-index.json",
+    "font-categories-index.json",
+    "font-popular-index.json",
+    "stats.json",
+    "checksums.json",
+    "CHANGELOG.md"
+  ],
+  "file_count": 9,
+  "database_version": "2026/10"
+}
