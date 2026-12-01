@@ -1,153 +1,161 @@
 {
-  "generated": "2026-11-01T08:35:01.325704Z",
-  "database_version": "2026/11",
-  "database_updated": "2026-11-01T08:34:31.334032Z",
+  "generated": "2026-12-01T18:27:30.888484Z",
+  "database_version": "2026/12",
+  "database_updated": "2026-12-01T18:27:06.773993Z",
   "basic": {
-    "total_families": 2442,
-    "total_variants": 3923,
-    "avg_variants_per_family": 1.61,
+    "total_families": 2449,
+    "total_variants": 3927,
+    "avg_variants_per_family": 1.6,
     "categories": {
-      "sans-serif": 2168,
-      "serif": 129,
+      "sans-serif": 2172,
+      "serif": 131,
       "monospace": 67,
       "handwriting": 50,
-      "display": 28
+      "display": 29
     },
     "weights": {
-      "400": 2664,
-      "700": 529,
+      "400": 2671,
+      "700": 528,
       "300": 223,
-      "500": 125,
+      "500": 124,
       "200": 120,
       "600": 111,
       "100": 84,
-      "900": 67
+      "900": 66
     },
     "styles": {
-      "normal": 3186,
-      "italic": 734,
+      "normal": 3188,
+      "italic": 736,
       "oblique": 3
     }
   },
   "file_sizes": {
     "overall": {
-      "total_files": 2721,
-      "total_size_mb": 1803.68,
-      "avg_size_kb": 678.78,
-      "median_size_kb": 154.14,
+      "total_files": 2723,
+      "total_size_mb": 1804.72,
+      "avg_size_kb": 678.67,
+      "median_size_kb": 154.59,
       "min_size_kb": 14.45,
       "max_size_kb": 57346.46,
-      "std_dev_kb": 2571.92
+      "std_dev_kb": 2570.97
     },
     "by_category": {
       "sans-serif": {
-        "count": 2405,
-        "avg_size_kb": 662.52,
-        "total_size_mb": 1556.02
+        "count": 2402,
+        "avg_size_kb": 661.64,
+        "total_size_mb": 1552.01
+      },
+      "serif": {
+        "count": 163,
+        "avg_size_kb": 1134.22,
+        "total_size_mb": 180.54
       },
       "monospace": {
         "count": 79,
         "avg_size_kb": 610.4,
         "total_size_mb": 47.09
       },
-      "serif": {
-        "count": 159,
-        "avg_size_kb": 1132.76,
-        "total_size_mb": 175.89
-      },
-      "display": {
-        "count": 28,
-        "avg_size_kb": 237.86,
-        "total_size_mb": 6.5
-      },
       "handwriting": {
         "count": 50,
         "avg_size_kb": 372.32,
         "total_size_mb": 18.18
+      },
+      "display": {
+        "count": 29,
+        "avg_size_kb": 243.34,
+        "total_size_mb": 6.89
       }
     },
     "by_weight": {
       "400": {
-        "count": 1777,
-        "avg_size_kb": 732.01
+        "count": 1780,
+        "avg_size_kb": 736.66
       },
       "700": {
-        "count": 103,
-        "avg_size_kb": 373.87
+        "count": 102,
+        "avg_size_kb": 342.79
+      },
+      "500": {
+        "count": 26,
+        "avg_size_kb": 406.37
       },
       "300": {
         "count": 85,
-        "avg_size_kb": 849.68
-      },
-      "500": {
-        "count": 27,
-        "avg_size_kb": 515.48
-      },
-      "100": {
-        "count": 37,
-        "avg_size_kb": 637.53
-      },
-      "200": {
-        "count": 43,
-        "avg_size_kb": 329.83
+        "avg_size_kb": 849.67
       },
       "600": {
         "count": 22,
         "avg_size_kb": 321.25
       },
+      "100": {
+        "count": 37,
+        "avg_size_kb": 637.27
+      },
+      "200": {
+        "count": 43,
+        "avg_size_kb": 329.83
+      },
       "900": {
-        "count": 18,
-        "avg_size_kb": 697.13
+        "count": 17,
+        "avg_size_kb": 529.3
       }
     }
   },
   "previews": {
-    "families_with_previews": 2371,
-    "total_compressed_size": 8364484,
-    "avg_preview_size": 3528.0,
-    "median_preview_size": 2140,
+    "families_with_previews": 2378,
+    "total_compressed_size": 8382080,
+    "avg_preview_size": 3525.0,
+    "median_preview_size": 2140.0,
     "min_preview_size": 208,
     "max_preview_size": 119520,
-    "total_preview_size_mb": 7.98
+    "total_preview_size_mb": 7.99
   },
   "licenses": {
     "distribution": {
-      "OFL": 2382,
+      "OFL": 2393,
       "LICENSE": 42,
-      "Open Source": 7,
       "Apache": 6,
-      "LICENCE": 5
+      "LICENCE": 5,
+      "Open Source": 3
     },
     "by_category": {
       "sans-serif": {
-        "OFL": 2108,
+        "OFL": 2116,
         "LICENSE": 42,
-        "Open Source": 7,
         "Apache": 6,
-        "LICENCE": 5
+        "LICENCE": 5,
+        "Open Source": 3
+      },
+      "serif": {
+        "OFL": 131
       },
       "monospace": {
         "OFL": 67
       },
-      "serif": {
-        "OFL": 129
-      },
-      "display": {
-        "OFL": 28
-      },
       "handwriting": {
         "OFL": 50
+      },
+      "display": {
+        "OFL": 29
       }
     }
   },
   "popular": {
     "most_variants": [
       {
-        "family": "Trirong",
+        "family": "Barlow Semi Condensed",
         "variants": 18
       },
       {
-        "family": "Barlow Condensed",
+        "family": "Lato",
+        "variants": 18
+      },
+      {
+        "family": "Montserrat Alternates",
+        "variants": 18
+      },
+      {
+        "family": "Fira Sans Extra Condensed",
         "variants": 18
       },
       {
@@ -159,27 +167,19 @@
         "variants": 18
       },
       {
-        "family": "Taviraj",
-        "variants": 18
-      },
-      {
-        "family": "Lato",
-        "variants": 18
-      },
-      {
-        "family": "Fira Sans Extra Condensed",
-        "variants": 18
-      },
-      {
-        "family": "Barlow Semi Condensed",
-        "variants": 18
-      },
-      {
         "family": "Prompt",
         "variants": 18
       },
       {
-        "family": "Montserrat Alternates",
+        "family": "Taviraj",
+        "variants": 18
+      },
+      {
+        "family": "Barlow Condensed",
+        "variants": 18
+      },
+      {
+        "family": "Trirong",
         "variants": 18
       },
       {
@@ -195,61 +195,57 @@
         "variants": 16
       },
       {
-        "family": "Alegreya Sans SC",
-        "variants": 14
-      },
-      {
-        "family": "Rounded Mplus 1c",
-        "variants": 14
-      },
-      {
         "family": "Alegreya Sans",
         "variants": 14
       },
       {
-        "family": "Niramit",
+        "family": "Alegreya Sans SC",
+        "variants": 14
+      },
+      {
+        "family": "Fahkwang",
         "variants": 12
       },
       {
-        "family": "Mali",
+        "family": "Bai Jamjuree",
         "variants": 12
       },
       {
-        "family": "Chakra Petch",
+        "family": "KoHo",
         "variants": 12
       },
       {
         "family": "Kodchasan",
         "variants": 12
+      },
+      {
+        "family": "Chakra Petch",
+        "variants": 12
       }
     ],
     "most_weights": [
       {
-        "family": "Trirong",
+        "family": "Barlow Semi Condensed",
         "weights": 8
       },
       {
-        "family": "Saira Condensed",
+        "family": "Encode Sans Expanded",
         "weights": 8
       },
       {
-        "family": "Encode Sans Semi Condensed",
+        "family": "Lato",
         "weights": 8
       },
       {
-        "family": "Barlow Condensed",
+        "family": "Montserrat Alternates",
         "weights": 8
       },
       {
-        "family": "Saira ExtraCondensed",
+        "family": "Fira Sans Extra Condensed",
         "weights": 8
       },
       {
         "family": "Encode Sans Condensed",
-        "weights": 8
-      },
-      {
-        "family": "Encode Sans Semi Expanded",
         "weights": 8
       },
       {
@@ -261,32 +257,36 @@
         "weights": 8
       },
       {
+        "family": "Prompt",
+        "weights": 8
+      },
+      {
+        "family": "Saira SemiCondensed",
+        "weights": 8
+      },
+      {
         "family": "Taviraj",
         "weights": 8
       },
       {
-        "family": "Lato",
+        "family": "Saira ExtraCondensed",
         "weights": 8
       },
       {
-        "family": "Fira Sans Extra Condensed",
+        "family": "Encode Sans Semi Condensed",
         "weights": 8
       },
       {
-        "family": "Barlow Semi Condensed",
+        "family": "Barlow Condensed",
         "weights": 8
       },
       {
         "family": "Gothic A1",
         "weights": 8
-      },
-      {
-        "family": "Prompt",
-        "weights": 8
       }
     ],
-    "single_variant_families": 1753,
-    "multi_variant_families": 689
+    "single_variant_families": 1758,
+    "multi_variant_families": 691
   },
   "quality": {
     "completeness": {
@@ -305,28 +305,28 @@
       "weights_covered": 8,
       "most_common_category": [
         "sans-serif",
-        2168
+        2172
       ],
       "most_common_weight": [
         400,
-        2664
+        2671
       ]
     }
   },
   "database": {
-    "original_database_size_kb": 9262.52,
+    "original_database_size_kb": 9282.36,
     "optimized_files": {
-      "font-database-optimized.json": 9262.52,
-      "font-database.json.gz": 6293.97
+      "font-database-optimized.json": 9282.36,
+      "font-database.json.gz": 6308.24
     },
     "index_files": {
-      "font-families-index.json": 41.17,
-      "font-categories-index.json": 41.22,
+      "font-families-index.json": 41.33,
+      "font-categories-index.json": 41.38,
       "font-popular-index.json": 3.82
     },
-    "database_version": "2026/11",
-    "last_updated": "2026-11-01T08:34:31.334032Z",
+    "database_version": "2026/12",
+    "last_updated": "2026-12-01T18:27:06.773993Z",
     "optimization_applied": true,
-    "total_distribution_size_kb": 24905.23
+    "total_distribution_size_kb": 24959.49
   }
 }
