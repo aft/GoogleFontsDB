@@ -1,7 +1,7 @@
 {
-  "font-database-optimized.json": "85b96fa1c8e06490d844e380de7ea546fa07dadb29ea1eb2d8109c6b39fc2f99",
-  "font-database.json.gz": "e54ae6cf28cbcf16f76171319222888213a08fe4cc06981ae03d2a07ee3b95eb",
-  "font-families-index.json": "f3ca0fe7352ffac2db1f3a14200183c727587ad14af568adbd6580990a53dc1b",
-  "font-categories-index.json": "7b2661bc365f6fb4ea194123216da9788cfbefef29db8fec6129c88ea095d6ab",
-  "font-popular-index.json": "ed0883ab2b4243ad0b68c81c76c2d5bd25835272f7cfbb9d0f446711747371d9"
+  "font-database-optimized.json": "397d0cddf2ea4f186c16ad2e3d3fe95ab74356e64306eab6071984f627d68aa2",
+  "font-database.json.gz": "0e97c8f3369774e335e91417e8f013a6430092a5d18026c54575a2dead50c2c8",
+  "font-families-index.json": "41b2be69c5d28139f5b2c8f889a40ec3d7b5e1988d9ff7e807201c32e591363e",
+  "font-categories-index.json": "7893fd0e438e6fdf8ea385694060d57e4a79d5403faa099cb22035d1f31542eb",
+  "font-popular-index.json": "3d334215c87c15e7a65d8d077f1da6215e540abb085558ac8401a68a4f742fc1"
 }

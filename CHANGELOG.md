@@ -2,6 +2,24 @@
 
 All notable changes to the Google Fonts database will be documented in this file.
 
+## [2027/01] - 2027-01-01
+
+## 📈 Database Changes
+
+**Total font families:** 2,455 (+6 from previous version)
+
+### ✨ New Fonts (6)
+
+**Sans-Serif:**
+- **Google Sans Gurage** (2 variants)
+- **Google Sans Khmer Loopless** (2 variants)
+- **Google Sans Lao Loopless** (2 variants)
+- **Google Sans Thai Loopless** (2 variants)
+- **Metropolitan Line** (1 variants)
+- **Sistype** (3 variants)
+
+---
+
 ## [2026/12] - 2026-12-01
 
 ## 📈 Database Changes
